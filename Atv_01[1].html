@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+        let mes = Number(prompt("Digite um número de 1 a 12:"));
+        let nome;
+
+        switch (mes) {
+            case 1:
+                nome = "Janeiro";
+                break; // Interrompe a execução do switch
+            case 2:
+                nome = "Fevereiro";
+                break;
+            case 3: 
+                nome = "Março";
+                break;
+            case 4:
+                nome = "Abril";
+                break;
+            case 5:
+                nome = "Maio";
+                break;
+            case 6:
+                nome = "Junho";
+                break;
+            case 7:
+                nome = "Julho";    
+                break;
+            case 8:
+                nome = "Agosto";    
+                break;
+            case 9:
+                nome = "Setembro";    
+                break;
+            case 10:
+                nome = "Outubro";    
+                break;
+            case 11:
+                nome = "Novembro";    
+                break;
+            case 12:
+                nome = "Dezembro";    
+                break;
+            default: // Caso nenhum dos casos anteriores seja atendido
+                nome = "Número inválido";
+        }
+
+        alert("O mês é: " + nome);
+
+    </script>
+    
+</body>
+</html>
